@@ -81,7 +81,7 @@ hr{margin:55px 0 24px;border:0;border-top:1px solid var(--line)}
 hr+p{font-size:16px;color:var(--muted)}
 code{font: .85em var(--mono);color:#d8f8af;overflow-wrap:anywhere}
 footer{padding:30px 0 56px;justify-content:space-between;border-top:1px solid var(--line);color:var(--muted)}
-html[lang=en] [lang=es],html[lang=es] [lang=en]{display:none!important}
+html[lang=en] [lang=es],html[lang=es] [lang=en]:not(.credit){display:none!important}
 @media(max-width:1000px){.layout{gap:5%;grid-template-columns:25% minmax(0,1fr)}aside{padding:0}.toc a{font-size:12px}.hero .art{width:56%;right:-7%}.hero .wrap{padding-block:52px}.dek{max-width:53%}th,td{padding:10px}}
 @media(max-width:850px){.layout{display:block;padding-top:36px}aside{display:none}article{margin:auto}.controls{gap:18px}h1{font-size:6.25vw}.actions{gap:14px}.primary{gap:14px;padding:12px 16px}.minor{font-size:12px}.meta{font-size:11px;gap:8px}}
 @media(max-width:700px){.bar{height:62px}.brand{font-size:18px;gap:7px}.mark{font-size:19px}.controls{gap:16px}.switch button{padding:4px 8px}summary span{display:none}.hero .wrap{padding-block:28px 32px;display:flex;flex-direction:column}.hero .art{order:1;position:static;transform:none;width:min(89%,330px);margin:-8px auto -6px}.meta{font-size:11px;justify-content:center;letter-spacing:.025em}h1{order:2;font-size:clamp(38px,11.3vw,65px);margin:0 0 19px}html[lang=es] h1{font-size:10vw}.dek{order:3;max-width:100%;font-size:17px}.actions{order:4;gap:18px;margin-top:23px}.hero:before{mask-image:linear-gradient(180deg,black,transparent 78%);-webkit-mask-image:linear-gradient(180deg,black,transparent 78%)}article{font-size:18px;line-height:1.63}.brief{font-size:17px}.layout{padding-top:26px}.primary{font-size:13px}.layout table{font-size:15px}table.comparison,table.comparison tbody,.comparison td,.comparison tr{display:block;width:100%!important}.comparison thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}.comparison td{border:none;padding:6px 15px}.comparison td:first-child{padding-block:12px;border-bottom:1px solid var(--line);font-size:18px;margin-bottom:8px}.comparison tr{border:1px solid var(--line);margin:0 0 22px;padding-bottom:12px}.comparison td[data-label]:before{display:block;content:attr(data-label);font:12px/1.4 var(--mono);color:var(--acid);margin-bottom:5px}.hero .minor{gap:4px}.meta b:first-of-type,.meta span:first-child{display:none}article h2{margin-top:42px;padding-top:32px}td:first-child{min-width:0}footer{font-size:12px}}
@@ -935,7 +935,7 @@ function update(){
 }
 function show(lang){
  root.lang=lang
- document.title=(lang==="es"?"Bitcoin debería sobrevivir a su<br>propia criptografía":"Bitcoin Should Outlive Its Own Cryptography")+" — d4c7.raw"
+ document.title=(lang==="es"?"Bitcoin debería sobrevivir a su propia criptografía":"Bitcoin Should Outlive Its Own Cryptography")+" — d4c7.raw"
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang))
  links=[...document.querySelectorAll('main[lang='+lang+'] .toc a')]
  heads=links.map(l=>document.getElementById(l.hash.slice(1)))

@@ -9,8 +9,7 @@
 
 ## Estructura
 
-- index.html contiene la portada y el bucle de artículos, con la entrada inaugural bilingüe al final.
-- bitcoin/index.html conserva el diseño propio del primer artículo. Los enlaces #es y #en abren el idioma elegido.
+- index.html contiene la portada y el bucle de artículos.
 - _layouts/post.html es la plantilla de lectura para las siguientes entradas en Markdown.
 - assets/blog.css define la apariencia general. Las fuentes y las ilustraciones son locales.
 - feed.xml genera el RSS. La zona horaria es Europe/Madrid.

@@ -17,11 +17,4 @@ layout: null
 <description>{{ post.description | default: post.excerpt | strip_html | xml_escape }}</description>
 </item>
 {% endfor %}
-<item>
-<title>Bitcoin debería sobrevivir a su propia criptografía</title>
-<link>{{ '/bitcoin/' | absolute_url | xml_escape }}#es</link>
-<guid>{{ '/bitcoin/' | absolute_url | xml_escape }}#es</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
-<description>Una propuesta para preservar el control histórico de las claves mediante sellos de prueba confidenciales y renovables.</description>
-</item>
 </channel></rss>

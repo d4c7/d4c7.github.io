@@ -36,15 +36,9 @@ layout: null
 <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 43 | escape }}</p>
 <a class="read" href="{{ post.url | relative_url }}">Leer artículo ↗</a>
 </div></article>
+{% else %}
+<p class="empty">Sin artículos publicados.</p>
 {% endfor %}
-<article class="entry bitcoin">
-<a class="poster" href="bitcoin/#es" aria-hidden="true" tabindex="-1"><img src="assets/bitcoin.webp" width="1440" height="1240" alt=""></a>
-<div><div class="meta"><time datetime="2026-12-24">24.12.2026</time><span>Criptografía</span></div>
-<h3><a href="bitcoin/#es">Bitcoin debería sobrevivir a su propia criptografía</a></h3>
-<p>¿Y si Satoshi hubiera protegido sus claves ayer sin mover un solo bitcoin? Propongo una forma de demostrar el control de una clave sin anunciar quién ha tomado precauciones.</p>
-<div class="langs"><a class="read" href="bitcoin/#es">Leer artículo ↗</a><a class="alt" href="bitcoin/#en" lang="en">Read in English ↗</a></div>
-</div>
-</article>
 </section>
 <section class="frame about" id="acerca"><h2>Acerca de</h2><div>
 <p>Soy <a href="https://github.com/d4c7">d4c7</a>. A veces la pregunta aparece mientras escribo código. Otras, al desmontar algo que ha dejado de funcionar.</p>

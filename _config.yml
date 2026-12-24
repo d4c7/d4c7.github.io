@@ -1,0 +1,16 @@
+title: d4c7.raw
+description: Cuaderno técnico de d4c7 sobre software, hardware y criptografía.
+url: "https://d4c7.github.io"
+baseurl: ""
+lang: es
+timezone: Europe/Madrid
+future: false
+markdown: kramdown
+permalink: /articulos/:title/
+exclude: ["README.md", "GUIA.md", "plantilla.md"]
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

@@ -1,0 +1,55 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>d4c7.raw — Cuaderno técnico</title>
+<meta name="description" content="Un cuaderno técnico sobre software, hardware y criptografía. Experimentos, propuestas y preguntas abiertas de d4c7.">
+<meta name="theme-color" content="#090c0a">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/blog.css">
+<link rel="alternate" type="application/rss+xml" title="d4c7.raw" href="feed.xml">
+</head>
+<body id="inicio">
+<header><div class="frame bar">
+<a class="brand" href="#inicio"><span aria-hidden="true">&gt;_</span> d4c7.raw</a>
+<nav><a href="#archivo">Archivo</a><a href="#acerca">Acerca de</a><a href="https://github.com/d4c7">GitHub ↗</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="frame">
+<div class="landscape"></div>
+<div class="intro">
+<p class="label">Cuaderno técnico</p>
+<h1>d4c7<span>.raw</span></h1>
+<p>Escribo sobre software, hardware, criptografía y las preguntas que me llevan de un proyecto a otro.</p>
+</div></div></section>
+<section class="frame" id="archivo">
+<div class="line"><h2>Archivo</h2><a class="rss" href="feed.xml">RSS ↗</a></div>
+{% for post in site.posts %}
+<article class="entry{% unless post.cover %} plain{% endunless %}">
+{% if post.cover %}<a class="poster" aria-hidden="true" tabindex="-1" href="{{ post.url | relative_url }}"><img src="{{ post.cover | relative_url | escape }}" alt=""></a>{% endif %}
+<div><div class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d.%m.%Y" }}</time><span>{{ post.category | default: 'Tecnología' | escape }}</span></div>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+<p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 43 | escape }}</p>
+<a class="read" href="{{ post.url | relative_url }}">Leer artículo ↗</a>
+</div></article>
+{% endfor %}
+<article class="entry bitcoin">
+<a class="poster" href="bitcoin/#es" aria-hidden="true" tabindex="-1"><img src="assets/bitcoin.webp" width="1440" height="1240" alt=""></a>
+<div><div class="meta"><time datetime="2026-12-24">24.12.2026</time><span>Criptografía</span></div>
+<h3><a href="bitcoin/#es">Bitcoin debería sobrevivir a su propia criptografía</a></h3>
+<p>¿Y si Satoshi hubiera protegido sus claves ayer sin mover un solo bitcoin? Propongo una forma de demostrar el control de una clave sin anunciar quién ha tomado precauciones.</p>
+<div class="langs"><a class="read" href="bitcoin/#es">Leer artículo ↗</a><a class="alt" href="bitcoin/#en" lang="en">Read in English ↗</a></div>
+</div>
+</article>
+</section>
+<section class="frame about" id="acerca"><h2>Acerca de</h2><div>
+<p>Soy <a href="https://github.com/d4c7">d4c7</a>. A veces la pregunta aparece mientras escribo código. Otras, al desmontar algo que ha dejado de funcionar.</p>
+<p>En este cuaderno dejo por escrito qué he probado, qué he aprendido y qué me queda por entender.</p>
+</div></section>
+</main>
+<footer class="frame"><span>d4c7.raw</span><a href="#inicio">Volver arriba ↑</a></footer>
+</body></html>
